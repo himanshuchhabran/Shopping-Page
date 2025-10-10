@@ -1,4 +1,4 @@
-
+import { createSlice } from "@reduxjs/toolkit";
 
 export const CartSlice = createSlice({
     name: 'cart',
@@ -6,7 +6,7 @@ export const CartSlice = createSlice({
     reducers: {
         add:()=>{},
         remove:()=>{}
-    }
+        }
 });
 
 

@@ -1,11 +1,18 @@
 import React from 'react'
-
+import Navbar from "./components/Navbar"
+import { Routes,Route } from 'react-router-dom'
+import Cart from "./pages/Cart"
+import Home from './pages/Home'
 
 const App = () => {
   return (
-    <div>
+    <div className='w-11/12 mx-auto bg-[#be2e2e22]'>
+      <div>
+        <Navbar/>
+      </div>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Home/>} />
+        <Route path="/cart" element={<Cart/>}/>
       </Routes>
     </div>
   )
